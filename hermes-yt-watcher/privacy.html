@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité — Hermes YouTube Watcher</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; max-width: 760px; margin: 3rem auto; padding: 0 1.2rem; line-height: 1.65; color: #1f2328; }
+  h1 { font-size: 1.7rem; } h2 { margin-top: 2rem; font-size: 1.15rem; }
+  a { color: #0969da; } .muted { color: #6e7781; font-size: .9rem; }
+</style>
+</head>
+<body>
+  <h1>Politique de confidentialité — Hermes YouTube Watcher</h1>
+  <p class="muted">Dernière mise à jour : décembre 2026.</p>
+
+  <p>Cette application est un outil personnel utilisé uniquement par son propriétaire. La présente politique décrit les données traitées et leur usage.</p>
+
+  <h2>1. Données auxquelles l'application accède</h2>
+  <ul>
+    <li>Les informations des vidéos de la playlist YouTube du propriétaire (titres, identifiants, métadonnées publiques) via l'API YouTube Data v3.</li>
+    <li>Un jeton d'autorisation OAuth Google (jeton de rafraîchissement) permettant d'agir sur les playlists du propriétaire uniquement.</li>
+  </ul>
+
+  <h2>2. Utilisation des données</h2>
+  <p>Les données servent exclusivement à : lire la playlist source, analyser les nouvelles vidéos via NotebookLM, puis déplacer les vidéos traitées vers une playlist de destination. Aucune autre finalité.</p>
+
+  <h2>3. Stockage</h2>
+  <p>Les jetons OAuth et les résultats d'analyse sont stockés localement sur le serveur privé du propriétaire. Aucune donnée n'est transmise à des tiers autres que les services Google nécessaires au fonctionnement (YouTube Data API, NotebookLM).</p>
+
+  <h2>4. Partage</h2>
+  <p>Aucune donnée n'est vendue, louée ni partagée avec des tiers. L'application n'est pas distribuée et n'a pas d'autres utilisateurs que son propriétaire.</p>
+
+  <h2>5. Conservation et suppression</h2>
+  <p>Le propriétaire peut supprimer à tout moment le jeton OAuth (en révoquant l'accès de l'application depuis son compte Google) et les données d'analyse stockées localement.</p>
+
+  <h2>6. Portée de l'autorisation</h2>
+  <p>L'application demande la portée <code>youtube.force-ssl</code>, strictement nécessaire à la gestion des playlists du propriétaire.</p>
+
+  <h2>7. Contact</h2>
+  <p>Pour toute question relative à cette politique : via le compte GitHub <a href="https://github.com/koomany94">koomany94</a>.</p>
+</body>
+</html>
